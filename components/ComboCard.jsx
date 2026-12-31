@@ -1,4 +1,5 @@
 "use client";
+import T from "@/components/T";
 
 import Link from "next/link";
 import { useCart } from "@/lib/cart-context";
@@ -45,7 +46,7 @@ export default function ComboCard({ combo, products }) {
             className="btn"
             onClick={() => add(combo.id, combo.weight, 1)}
           >
-            Add combo to cart
+            <T>Add combo to cart</T>
           </button>
         </div>
       </div>

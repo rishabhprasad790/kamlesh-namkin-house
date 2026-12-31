@@ -1,4 +1,5 @@
 "use client";
+import T from "@/components/T";
 
 import Link from "next/link";
 import { useState } from "react";
@@ -36,7 +37,7 @@ export default function ProductCard({ product }) {
           width="1200"
           height="1366"
         />
-        {product.best && <span className="badge">Best seller</span>}
+        {product.best && <span className="badge"><T>Best seller</T></span>}
       </Link>
       <div className="card-body">
         <h3>
@@ -69,7 +70,7 @@ export default function ProductCard({ product }) {
             onClick={() => add(product.id, pack, 1)}
             aria-label={`Add ${product.name} to cart`}
           >
-            Add to cart
+            <T>Add to cart</T>
           </button>
         </div>
       </div>

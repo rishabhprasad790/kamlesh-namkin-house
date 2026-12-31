@@ -1,4 +1,5 @@
 "use client";
+import T from "@/components/T";
 
 import Link from "next/link";
 import { useState } from "react";
@@ -25,7 +26,7 @@ export default function MoodPicker({ products }) {
             aria-pressed={mood === k}
             onClick={() => setMood(k)}
           >
-            {k[0].toUpperCase() + k.slice(1)}
+            <T>{k[0].toUpperCase() + k.slice(1)}</T>
           </button>
         ))}
       </div>
@@ -34,7 +35,7 @@ export default function MoodPicker({ products }) {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           id="mood-pic"
-          src={imageSrc(photo, "table")}
+          src={mood === "spicy" ? "/images/tamtam-bowl.avif" : imageSrc(photo, "table")}
           alt=""
           width="1200"
           height="1366"

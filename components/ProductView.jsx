@@ -1,4 +1,5 @@
 "use client";
+import T from "@/components/T";
 
 import Link from "next/link";
 import { useState } from "react";
@@ -59,7 +60,7 @@ export default function ProductView({ product }) {
 
       <div className="info">
         <nav className="crumbs" aria-label="Breadcrumb">
-          <Link href="/shop">Shop</Link>
+          <Link href="/shop"><T>Shop</T></Link>
           <span aria-hidden="true">/</span>
           <Link href={`/shop?c=${product.cat}`}>{categories[product.cat]}</Link>
         </nav>
@@ -96,7 +97,7 @@ export default function ProductView({ product }) {
             </button>
           </div>
           <button type="button" className="btn btn-light" onClick={() => add(product.id, pack, qty)}>
-            Add to cart
+            <T>Add to cart</T>
           </button>
         </div>
 

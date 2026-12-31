@@ -1,4 +1,5 @@
 "use client";
+import T from "@/components/T";
 
 import { useEffect, useState } from "react";
 import { useSearchParams } from "next/navigation";

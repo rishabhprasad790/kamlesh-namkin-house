@@ -1,4 +1,5 @@
 "use client";
+import T, { LangSelect } from "@/components/T";
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
@@ -9,6 +10,7 @@ const LINKS = [
   { href: "/shop#combos", label: "Combos" },
   { href: "/story", label: "Our story" },
   { href: "/contact", label: "Contact" },
+  { href: "/login", label: "Login" },
 ];
 
 export default function Header() {
@@ -39,7 +41,7 @@ export default function Header() {
               href={l.href}
               {...(active ? { "aria-current": "page" } : {})}
             >
-              {l.label}
+              <T>{l.label}</T>
             </Link>
           );
         })}
@@ -51,6 +53,7 @@ export default function Header() {
       </Link>
 
       <div className="head-tools">
+        <LangSelect />
         <Link aria-label="Search namkeen" className="icon" href="/shop#shop-search">
           <svg viewBox="0 0 24 24" aria-hidden="true">
             <circle cx="11" cy="11" r="7" />
@@ -63,7 +66,7 @@ export default function Header() {
           onClick={() => setCartOpen(true)}
           aria-label={`Cart, ${count} ${count === 1 ? "item" : "items"}`}
         >
-          Cart <span>{count}</span>
+          <T>Cart</T> <span>{count}</span>
         </button>
       </div>
     </header>
