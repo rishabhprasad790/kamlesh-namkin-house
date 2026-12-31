@@ -607,3 +607,6 @@ form.enq { display: grid; gap: 20px; align-content: start; }
   .card-buy .btn { width: 100%; min-height: 48px; }
   .toast { left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); max-width: none; transform: none; animation: none; justify-content: space-between; border-radius: 16px; }
 }
+
+#menu .lang { align-self: flex-start; margin: 20px 24px; }
+@media (max-width: 860px) { .head-tools .lang { display: none; } }

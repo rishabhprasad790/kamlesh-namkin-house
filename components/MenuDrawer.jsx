@@ -1,5 +1,5 @@
 "use client";
-import T from "@/components/T";
+import T, { LangSelect } from "@/components/T";
 
 import Link from "next/link";
 import { useEffect, useRef } from "react";
@@ -54,6 +54,7 @@ export default function MenuDrawer() {
           <Link href="/contact"><T>Contact</T></Link>
           <Link href="/login"><T>Login</T></Link>
         </nav>
+        <LangSelect />
       </div>
     </dialog>
   );
