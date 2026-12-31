@@ -1,0 +1,226 @@
+{
+  "shop": {
+    "name": "Kamlesh Namkin House",
+    "tagline": "Dil bole, thoda aur.",
+    "phone": "+91 79900 26963",
+    "whatsapp": "917990026963",
+    "email": "kamleshnamkin1987@gmail.com",
+    "freeShippingOver": 500,
+    "address": "497, Swad Quarters, Behind Sangam Society, Harni Road, Vadodara, Gujarat 390022",
+    "fssai": "20726032001690",
+    "since": 1987,
+    "social": {
+      "facebook": "https://www.facebook.com/share/1AXQEHHGou/",
+      "youtube": "https://youtube.com/@kamlesh.namkin_house",
+      "instagram": "https://www.instagram.com/kamlesh.namikn_house"
+    }
+  },
+  "categories": {
+    "best": "Best sellers",
+    "mix": "Mixtures",
+    "sev": "Sev",
+    "gathiya": "Gathiya",
+    "chivda": "Chivda",
+    "boondi": "Boondi",
+    "dal": "Dal & nuts"
+  },
+  "products": [
+    {
+      "id": "sp-tum-tum",
+      "name": "Tam Tam",
+      "tag": "Authentic Gujarati mixture",
+      "cat": "mix",
+      "best": true,
+      "color": "#C8501A",
+      "prices": { "250 g": 120, "500 g": 230 },
+      "short": "Sweet, tangy and spicy, with a bit of everything in each handful.",
+      "text": "The mixture we are known for. Tam Tam brings together a wide selection of traditional farsan and the bold, savoury spices of Gujarat, so no two handfuls are quite the same.",
+      "ingredients": "Besan, edible oil (vegetable oil), salt, black salt, sugar, rice flakes, corn flakes, raisins, garlic, ajwain, til, saunf, citric acid, coriander, groundnut, edible soda, turmeric powder, red chilli, black pepper, mixed spices, palak (spinach) and permitted green food colour.",
+      "allergy": "Contains groundnut and til (sesame). Made on premises that may process wheat-based products.",
+      "serve": "Straight from the bowl, or topped with onion, lime and coriander."
+    },
+    {
+      "id": "ratlami-sev",
+      "name": "Ratlami Sev",
+      "tag": "Cloves, garlic and bold spices",
+      "cat": "sev",
+      "best": true,
+      "color": "#5E1F1C",
+      "prices": { "250 g": 120, "500 g": 230 },
+      "short": "Peppery gram flour sev with clove, garlic and warming spice.",
+      "text": "Ratlam's famous sev, made the traditional way: thick, crisp strands of gram flour infused with cloves, garlic and warming whole spices.",
+      "serve": "Over poha, or by itself when you want the heat."
+    },
+    {
+      "id": "chana-jor-garam",
+      "name": "Chana Jor Garam",
+      "tag": "Spiced flattened chickpeas",
+      "cat": "dal",
+      "best": true,
+      "color": "#141B3F",
+      "prices": { "250 g": 110, "500 g": 210 },
+      "short": "Black chickpeas pressed flat, crisped and dusted with chatpata masala.",
+      "text": "Black chickpeas, roasted, pressed flat and dusted with a zesty chatpata masala. Crisp at the edges, with plenty of bite in the middle.",
+      "serve": "Straight from the pack, or with chopped onion and a squeeze of lime."
+    },
+    {
+      "id": "sp-dal-mix",
+      "name": "Special Dal Mix",
+      "tag": "Crisp dals with herbs and warm spice",
+      "cat": "dal",
+      "best": true,
+      "color": "#1F3B2C",
+      "prices": { "Standard pack": 220 },
+      "short": "Golden, crunchy dals packed with herbs and warm spice.",
+      "text": "A golden mix of crisp dals, tossed with herbs and warm spice. Hearty, crunchy and hard to put down.",
+      "serve": "In a deep bowl beside the chai, when friends drop by."
+    },
+    {
+      "id": "khatta-meetha-mix",
+      "name": "Khatta Meetha Mix",
+      "tag": "Sweet and tangy",
+      "cat": "mix",
+      "color": "#1D4229",
+      "prices": { "250 g": 110, "500 g": 210 },
+      "short": "Golden cornflakes, roasted peanuts and fine sev, sweet and tangy together.",
+      "text": "Crisp golden cornflakes, roasted peanuts and fine sev, balanced between sweet and tangy spice. The one that pleases everybody at the table.",
+      "serve": "For sharing, especially with children."
+    },
+    {
+      "id": "dalmoth",
+      "name": "Dalmoth",
+      "tag": "Crispy lentils and fine sev",
+      "cat": "mix",
+      "color": "#4A0D18",
+      "prices": { "250 g": 120, "500 g": 230 },
+      "short": "Fried masoor lentils tossed through ultra-fine sev.",
+      "text": "Savoury fried masoor lentils tossed with ultra-fine chickpea sev and bold traditional seasoning. Small, crisp and deeply savoury.",
+      "serve": "With hot tea, by the spoonful."
+    },
+    {
+      "id": "masala-chivda",
+      "name": "Masala Chivda",
+      "tag": "Special corn mixture",
+      "cat": "chivda",
+      "color": "#7A2015",
+      "prices": { "250 g": 115, "500 g": 220 },
+      "short": "Spiced cornflakes tossed in our aromatic house blend.",
+      "text": "Crunchy cornflakes tossed in our own bold, aromatic spice blend. Light in the hand and loud in the mouth.",
+      "serve": "As it is, or as the crunch on a quick chaat."
+    },
+    {
+      "id": "chivda",
+      "name": "Chivda",
+      "tag": "Crispy flattened rice flakes",
+      "cat": "chivda",
+      "color": "#1D424F",
+      "prices": { "250 g": 105, "500 g": 200 },
+      "short": "Light poha, roasted peanuts and Gujarati masala.",
+      "text": "Light, crisp flattened rice tossed with roasted peanuts and an aromatic Gujarati masala. A gentle, everyday sort of snack.",
+      "serve": "Mid-morning, mid-afternoon, or on a long train journey."
+    },
+    {
+      "id": "nylon-sev",
+      "name": "Nylon Sev",
+      "tag": "Ultra-fine chickpea strands",
+      "cat": "sev",
+      "color": "#532B5C",
+      "prices": { "250 g": 110, "500 g": 210 },
+      "short": "Feather-light gram flour strands that melt as they crunch.",
+      "text": "Feather-light, ultra-fine strands of gram flour. Simple, crisp and mild, which is exactly why it goes with everything.",
+      "serve": "Scattered over chaat and poha, or on its own in the evening."
+    },
+    {
+      "id": "palak-sev",
+      "name": "Palak Sev",
+      "tag": "No artificial colours",
+      "cat": "sev",
+      "color": "#2B4A1C",
+      "prices": { "250 g": 120, "500 g": 230 },
+      "short": "Spinach sev with fresh herbs. The green is all palak.",
+      "text": "Crisp sev with real spinach blended into the dough, then seasoned with fresh herbs and warm spice. The green comes from the palak, never from a dye.",
+      "serve": "Next to a pale sev, so everyone can argue over which is better."
+    },
+    {
+      "id": "papdi-gathiya",
+      "name": "Papdi Gathiya",
+      "tag": "Light and crispy ribbons",
+      "cat": "gathiya",
+      "color": "#2A5866",
+      "prices": { "250 g": 110, "500 g": 210 },
+      "short": "Crisp gram flour ribbons with a delicate, melting crunch.",
+      "text": "Light, crisp gram flour ribbons with the delicate, melt-in-the-mouth crunch Gujarat is loved for. A daily farsan, and a festive one.",
+      "serve": "With fried green chillies and a cup of tea."
+    },
+    {
+      "id": "masala-boondi",
+      "name": "Masala Boondi",
+      "tag": "No artificial colours",
+      "cat": "boondi",
+      "color": "#A84A12",
+      "prices": { "250 g": 100, "500 g": 190 },
+      "short": "Crisp gram flour pearls tossed in bold masala.",
+      "text": "Crispy little pearls of gram flour, tossed in bold masala. No artificial colours added.",
+      "serve": "By the handful, or stirred into cool raita."
+    },
+    {
+      "id": "chana-dal",
+      "name": "Chana Dal",
+      "tag": "Roasted and spiced for crunch",
+      "cat": "dal",
+      "color": "#86381F",
+      "prices": { "Standard pack": 180 },
+      "short": "Golden split chickpeas, spiced for a crunch you can count on.",
+      "text": "Golden split chickpeas, crisped and spiced. A traditional snack made from carefully selected dal, with a crunch you can count on.",
+      "serve": "By itself, or sprinkled over a meal for texture."
+    },
+    {
+      "id": "masala-nutcracker",
+      "name": "Masala Nutcracker",
+      "tag": "Spice-coated peanuts",
+      "cat": "dal",
+      "color": "#33190E",
+      "prices": { "Standard pack": 180 },
+      "short": "Peanuts in a craggy, crunchy masala coat.",
+      "text": "Whole peanuts in a craggy coat of traditional spices. A loud first crunch, then a slow, savoury warmth.",
+      "serve": "On your next chai break."
+    }
+  ],
+  "combos": [
+    {
+      "id": "combo-bestseller",
+      "name": "Kamlesh Bestseller Combo",
+      "weight": "1 kg in total",
+      "price": 420,
+      "mrp": 460,
+      "text": "Four iconic classics together in one airtight value pack.",
+      "items": ["sp-tum-tum", "khatta-meetha-mix", "ratlami-sev", "nylon-sev"]
+    },
+    {
+      "id": "combo-family",
+      "name": "Family Tea-Time Combo",
+      "weight": "1.5 kg in total",
+      "price": 610,
+      "mrp": 675,
+      "text": "Six crowd-pleasers for guests and everyday evening tea.",
+      "items": ["sp-tum-tum", "dalmoth", "masala-boondi", "papdi-gathiya", "palak-sev", "chivda"]
+    }
+  ],
+  "moods": {
+    "spicy": {
+      "photo": "chana-jor-garam",
+      "text": "Bold and fiery, with chilli, black pepper, clove and garlic.",
+      "items": ["ratlami-sev", "chana-jor-garam", "masala-chivda", "masala-nutcracker"]
+    },
+    "savoury": {
+      "photo": "dalmoth",
+      "text": "Classic crunch and earthy flavour, led by cumin, coriander and golden lentils.",
+      "items": ["dalmoth", "papdi-gathiya", "nylon-sev", "sp-dal-mix"]
+    },
+    "sweet": {
+      "photo": "khatta-meetha-mix",
+      "text": "For those who love a hint of sugar with their spice.",
+      "items": ["khatta-meetha-mix", "sp-tum-tum"]
+    }
+  }
+}

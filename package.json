@@ -1,0 +1,20 @@
+{
+  "name": "kamlesh-namkin-house",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack e-commerce site for Kamlesh Namkin House, Gujarati namkeen from Vadodara since 1987.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "images": "node scripts/generate-images.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}
