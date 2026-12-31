@@ -1,4 +1,5 @@
 "use client";
+import T from "@/components/T";
 
 import Link from "next/link";
 import { useState } from "react";
@@ -37,7 +38,7 @@ export default function Hero({ products }) {
             own blended spices since 1987.
           </p>
           <Link className="btn btn-dark" href="/shop">
-            Shop the range
+            <T>Shop the range</T>
           </Link>
         </div>
       </div>

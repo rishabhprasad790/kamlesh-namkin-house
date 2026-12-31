@@ -1,4 +1,5 @@
 "use client";
+import T from "@/components/T";
 
 import { useCart } from "@/lib/cart-context";
 
@@ -15,7 +16,7 @@ export default function CartToast() {
         cart
       </span>
       <button type="button" className="toast-view" onClick={() => setCartOpen(true)}>
-        View cart
+        <T>View cart</T>
       </button>
     </div>
   );

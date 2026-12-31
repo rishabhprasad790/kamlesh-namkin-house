@@ -1,3 +1,4 @@
+import T from "@/components/T";
 import Link from "next/link";
 import Hero from "@/components/Hero";
 import ProductCard from "@/components/ProductCard";
@@ -24,7 +25,7 @@ export default function HomePage() {
 
       <section className="section wrap best">
         <div className="head-row">
-          <h2>Our best sellers</h2>
+          <h2><T>Our best sellers</T></h2>
           <Link className="link" href="/shop">
             See all {products.length} namkeens
           </Link>
@@ -75,7 +76,7 @@ export default function HomePage() {
       </section>
 
       <section className="section wrap" id="mood">
-        <h2>What are you in the mood for?</h2>
+        <h2><T>What are you in the mood for?</T></h2>
         <MoodPicker products={products} />
       </section>
 
@@ -89,14 +90,14 @@ export default function HomePage() {
           height="1500"
         />
         <div className="wrap">
-          <h2>Made for the everyday table</h2>
+          <h2><T>Made for the everyday table</T></h2>
           <p>Snack straight from the bowl, or serve it with chai when guests drop by.</p>
         </div>
       </section>
 
       <section className="section wrap">
         <div className="head-row">
-          <h2>Better together</h2>
+          <h2><T>Better together</T></h2>
           <p className="lead">
             Family favourites packed for gifting, travel and evening chai, at
             less than the price of the packs.
@@ -121,7 +122,7 @@ export default function HomePage() {
               blends and premium ingredients. We have never cut corners.
             </p>
             <Link className="btn btn-light" href="/story">
-              Read our story
+              <T>Read our story</T>
             </Link>
           </div>
         </div>

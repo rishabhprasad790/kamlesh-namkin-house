@@ -1,3 +1,4 @@
+import T from "@/components/T";
 import Link from "next/link";
 import { shop } from "@/lib/catalog";
 import SocialLinks from "@/components/SocialLinks";
@@ -14,7 +15,7 @@ export default function Footer() {
           <SocialLinks />
         </div>
         <div>
-          <h2>Shop</h2>
+          <h2><T>Shop</T></h2>
           <ul>
             <li><Link href="/shop">All namkeen</Link></li>
             <li><Link href="/shop?c=best">Best sellers</Link></li>
@@ -26,8 +27,8 @@ export default function Footer() {
         <div>
           <h2>House</h2>
           <ul>
-            <li><Link href="/story">Our story</Link></li>
-            <li><Link href="/contact">Contact</Link></li>
+            <li><Link href="/story"><T>Our story</T></Link></li>
+            <li><Link href="/contact"><T>Contact</T></Link></li>
           </ul>
         </div>
         <div>

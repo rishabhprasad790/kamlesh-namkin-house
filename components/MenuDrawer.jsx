@@ -1,4 +1,5 @@
 "use client";
+import T from "@/components/T";
 
 import Link from "next/link";
 import { useEffect, useRef } from "react";
@@ -28,7 +29,7 @@ export default function MenuDrawer() {
     >
       <div className="drawer">
         <div className="drawer-head">
-          <h2 id="menu-title">Menu</h2>
+          <h2 id="menu-title"><T>Menu</T></h2>
           <button
             type="button"
             className="icon"
@@ -46,11 +47,12 @@ export default function MenuDrawer() {
             if (e.target.closest("a")) setMenuOpen(false);
           }}
         >
-          <Link href="/">Home</Link>
-          <Link href="/shop">Shop</Link>
-          <Link href="/shop#combos">Combos</Link>
-          <Link href="/story">Our story</Link>
-          <Link href="/contact">Contact</Link>
+          <Link href="/"><T>Home</T></Link>
+          <Link href="/shop"><T>Shop</T></Link>
+          <Link href="/shop#combos"><T>Combos</T></Link>
+          <Link href="/story"><T>Our story</T></Link>
+          <Link href="/contact"><T>Contact</T></Link>
+          <Link href="/login"><T>Login</T></Link>
         </nav>
       </div>
     </dialog>

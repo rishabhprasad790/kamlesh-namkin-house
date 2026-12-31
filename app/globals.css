@@ -599,3 +599,11 @@ form.enq { display: grid; gap: 20px; align-content: start; }
   .adm-main { padding: 18px 16px 60px; }
   .adm-pack-row { grid-template-columns: 1fr 90px 22px auto; }
 }
+
+.btn { touch-action: manipulation; }
+.lang { min-height: 40px; border: 1px solid currentColor; border-radius: 99px; background: transparent; padding: 0 6px; }
+@media (max-width: 620px) {
+  .card-buy { flex-direction: column; align-items: stretch; }
+  .card-buy .btn { width: 100%; min-height: 48px; }
+  .toast { left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); max-width: none; transform: none; animation: none; justify-content: space-between; border-radius: 16px; }
+}
